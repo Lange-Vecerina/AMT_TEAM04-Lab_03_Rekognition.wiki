@@ -1,6 +1,9 @@
 [WIP]
 
-# Why Java
 
-# Why JUnit for the tests
 
+## JUnit for the tests
+
+## AWS CLI
+
+## Credentials
