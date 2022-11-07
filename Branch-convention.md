@@ -12,11 +12,11 @@ For more information about Gitflow click [here](https://www.atlassian.com/git/tu
 
 ***main***
 
-This branch is the main branch. The final release that the user will use. Protected with PR, every merge on this branch from develop or from a hotfix branch needs to be validate by at least one member of the team.
+This branch is the main branch. The final release that the user will use. Protected with PR, every merge on this branch from develop or from a hotfix branch needs to be validated by at least one member of the team.
 
 ***develop***
 
-The developement branch
+The development branch. Used to protect the main branch. Once a feature is done, it is merged into this branch.
 
 ***feature/<feature_name>***
 

@@ -2,8 +2,24 @@
 
 
 
-## JUnit for the tests
+## Maven and Junit
 
+For the project we are using Maven and Junit 5 for managing dependencies, testing and integration.
+
+For more details on how to add Junit 5 dependencies see : https://www.jetbrains.com/help/idea/junit.html
 ## AWS CLI
 
-## Credentials
+For this project we will use the AWS CLI, allowing us to manage our AWS instances and more generaly communicate with
+the AWS cloud.
+
+For more information, see : https://aws.amazon.com/cli/?nc1=h_ls
+
+## Amazon Label Rekognition for images
+
+Amazon Label Rekognition for image is the service we will use to demonstrate de usage of our API.
+
+For more information see : https://docs.aws.amazon.com/rekognition/latest/dg/labels-detect-labels-image.html
+
+## Github Secrets
+
+For the login to AWS, we will use github secrets for the running tests, and environment variables.
