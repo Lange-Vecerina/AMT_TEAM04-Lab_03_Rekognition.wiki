@@ -1,6 +1,8 @@
 [WIP]
 
+## IDE used
 
+We are using IntelliJ IDE for this project, but you can use one that supports Java and that you like.
 
 ## Maven and Junit
 
@@ -22,4 +24,4 @@ For more information see : https://docs.aws.amazon.com/rekognition/latest/dg/lab
 
 ## Github Secrets
 
-For the login to AWS, we will use github secrets for the running tests, and environment variables.
+For the login to AWS, we will use github secrets for the running tests, and system environment variables for the app.
