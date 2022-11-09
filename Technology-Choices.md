@@ -25,3 +25,5 @@ For more information see : https://docs.aws.amazon.com/rekognition/latest/dg/lab
 ## Github Secrets
 
 For the login to AWS, we will use github secrets for the running tests, and system environment variables for the app.
+The reason is if someone does not want to use the default profile to log in, he can do it. AWS recommends different ways to setup user credentials.
+We choose the environment variables beaucause it was for us the easiest way to set it up in the project and in the Github Actions. 
