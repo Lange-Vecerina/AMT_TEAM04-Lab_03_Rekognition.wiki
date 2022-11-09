@@ -19,5 +19,15 @@ The following Sequence Diagram has been given after some reflection at the start
 
 ## Project File architecture
 
+![image](https://user-images.githubusercontent.com/45587342/200819487-9a290e1f-2691-43d9-a54e-4a8795ae7314.png)
 
-[WIP]
+
+***/docs :*** Contains a generated javadoc
+
+***/client :*** Contains everything of the AWS client (login with the credentials and so on...)
+
+***/helpers :*** Contains Helper implementation for managing buckets, label detectors and so on...
+
+***/helpers/data_object :*** Helpers to manage the bucket (CRUD) and publish a link.
+
+***/helpers/label_detector :*** Helpers to manage the label requests (asking for a request and getting result)

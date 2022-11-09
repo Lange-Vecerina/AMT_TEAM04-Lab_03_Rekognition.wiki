@@ -8,3 +8,5 @@ API that an user can use for label detection. The API connects then to a cloud s
 Once the result returned we can give it back to the user.
 The API needed to be easily adapted so it can run on different cloud services (Amazon Rekognition, 
 Google Cloud Vision ...) without impacting the user.
+
+Keep in mind that at this point the app is still on development. And that not everything has been implemented yet.
